@@ -11,16 +11,16 @@ pipeline {
 
         stage('Test') {
             steps {
-                bat 'python --version'
-                bat 'python -m pip install --upgrade pip'
-                bat 'python -m pip install pytest'
-                bat 'python -m pytest'
+                bat '"C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" --version'
+                bat '"C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" -m pip install --upgrade pip'
+                bat '"C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" -m pip install pytest'
+                bat '"C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" -m pytest'
             }
         }
 
         stage('Package') {
             steps {
-                bat 'python setup.py bdist_wheel'
+                bat '"C:\\Users\\ADMIN\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" setup.py bdist_wheel'
             }
         }
     }
