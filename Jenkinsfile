@@ -11,14 +11,14 @@ pipeline {
 
         stage('Test') {
             steps {
-                sh 'pip install pytest'
-                sh 'pytest'
+                bat 'pip install pytest'
+                bat 'pytest'
             }
         }
 
         stage('Package') {
             steps {
-                sh '''
+                bat '''
                 python setup.py bdist_wheel
                 '''
             }
